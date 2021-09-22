@@ -1,1 +1,1 @@
-Welcome to the T-Rex wiki!
+* [WebUI](https://github.com/trexminer/T-Rex/wiki/WebUI)
