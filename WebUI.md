@@ -3,13 +3,14 @@
 T-Rex comes with a built-in web monitoring/control page.
 By default, it is only accessible from the same PC where the miner is running - http://127.0.0.1:4067/.
 If you would like to use it from other machines in your local network you need to set `--api-bind-http` parameter, e.g.
-`--api-bind-http 192.168.0.15:4067` - replace IP address with yours.
+`--api-bind-http 192.168.0.15:4067` - replace IP address with yours. Alternatively, to bind to ALL available network interfaces, use `--api-bind-http 0.0.0.0:4067` - the URL to access the monitoring page will appear in the miner console.
+
 
 # Security
 
 By default, T-Rex WebUI provides read-only access to your mining statistics information and rig configuration.
 In order to be able to modify/update the settings, you need to set up a password as a security measure to prevent others
-changing your miner configuration.<br/>
+changing your miner configuration.  
 
 Steps to set up WebUI password:
 1. Open command prompt and navigate to the directory where the miner executable is.
