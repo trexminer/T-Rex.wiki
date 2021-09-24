@@ -30,3 +30,8 @@ At the moment, changing miner configuration is only possible if you've started t
 (`t-rex -c <config_file>`) as opposed to setting command line arguments in `*.bat`/`*.sh` scripts.
 Applying the changes for most parameters exposed on Settings page requires miner restart. You will be prompted to do so
 after clicking "SAVE SETTINGS" button. "RESTART MINER" button is the top of the page and will be glowing red.
+
+# Customisation
+
+If you prefer the look of our old WebUI, download [webui.zip](https://github.com/trexminer/T-Rex/releases/download/0.23.1/webui.zip), put it next to T-Rex executable, and restart the miner. It will automatically start using the old monitoring page.
+Alternatively, you can develop your own UI - use the old UI archive as a template. All HTML, JS, and CSS files must be in a ZIP archive called `webui.zip` for the miner to pick it up.
