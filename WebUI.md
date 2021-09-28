@@ -27,7 +27,8 @@ new password.
 # Config modification
 
 At the moment, changing miner configuration is only possible if you've started the miner using config file
-(`t-rex -c <config_file>`) as opposed to setting command line arguments in `*.bat`/`*.sh` scripts.
+(`t-rex -c <config_file>`) as opposed to setting command line arguments in `*.bat`/`*.sh` scripts - see config file
+example in the miner archive, it's called `config_example`.  
 Applying the changes for most parameters exposed on Settings page requires miner restart. You will be prompted to do so
 after clicking "SAVE SETTINGS" button. "RESTART MINER" button is the top of the page and will be glowing red.
 
