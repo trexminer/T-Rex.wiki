@@ -1,5 +1,3 @@
-# LHR guide
-
 As of T-Rex version 0.24.0 you have two options of how to use your LHR cards:
 
 ## Option 1: "dual mining" LHR unlock
