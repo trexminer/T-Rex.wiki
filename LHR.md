@@ -17,6 +17,7 @@ your parameters in JSON, for example:
 ```
 The above will set `octopus` as the second algo in dual mining mode.
 
+**Video guide**: https://youtu.be/7JwtKNiKdIM
 
 Various coins have different memory requirements, so below you will find a list of available combinations along with
 memory requirements at the time of writing.    
