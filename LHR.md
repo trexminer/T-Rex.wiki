@@ -60,10 +60,11 @@ This section will be updated as more people provide their feedback on what setti
 
 ## Option 2: "standard" LHR unlock
 
+### ETH
 T-Rex has partial LHR unlock functionality for 30xx GPUs mining `ethash` (~70% of full hashrate).  
 
-* In order to enable LHR mode, you need to explicitly tell the miner which GPUs are LHR and which are not.
-This is done by specifying `--lhr-tune` parameter which takes values from -1 to 95:  
+* LHR mode is enabled by default for LHR cards, however, if you want to override LHR card auto-detection, you can do
+so by specifying `--lhr-tune` parameter which takes values from -1 to 100:  
 `-1` - auto-mode (LHR tune is set to 71 (or 68 in low power mode) for LHR cards and 0 for non-LHR)  
 ` 0` - disabled (use for non-LHR cards)  
 `68` - recommended starting value for most LHR cards in low power mode (see `--lhr-low-power`)  
@@ -72,8 +73,22 @@ It can also be set for each GPU separately, e.g. `--lhr-tune 0,0,71.5,0` - this 
 is LHR and that it needs to start with the tuning value of `71.5`, while the rest of the cards are non-LHR.  
 HiveOS equivalent would be `"lhr-tune": "0,0,71.5,0"`
 
+### ERGO
+ERGO mining, as opposed to ETH, isn't targeted by LHR so its effect is not as pronounced.  
+
+* In order to enable LHR unlocker you need to explicitly tell the miner which GPUs are LHR limited at your current settings.  
+Commonly used LHR tune values:  
+` 0` - disabled (use for non-LHR cards, or the ones that aren't affected by LHR under the overclock you use)  
+`80` - GPUs with GDDR6 Hynix memory, these aren't working well with the unlocker, so you may need to try even lower setting  
+`91` - good starting point for GPUs with GDDR6 non-Hynix memory  
+`99` - use this value for your GDDR6X GPUs if you found it tricky to tweak OC settings not hitting LHR
 
 ## Tips
+
+* When miner tries to unlock LHR cards, by default it uses "LHR auto-tune" feature where it increases
+LHR tune automatically if the GPU is stable and doesn't hit LHR at the current tune value. It also decreases
+the tune value if it hits LHR too frequently. If you want to disable auto-tune and keep LHR tune value constant,
+run the miner with `--lhr-autotune-mode off`.
 
 * It's important **not** to set intensity values manually as that may interfere with the unlocking algorithm.
 
