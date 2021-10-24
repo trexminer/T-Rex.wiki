@@ -41,7 +41,7 @@ mode is not for you as the miner will be constantly hitting LHR locks.
 
 ### ETH+RVN
 
-Requires 8GB+ VRAM on linux and 10GB+ on windows.  
+Requires 10GB+ VRAM.  
 | GPU         | ETH hashrate | RVN hashrate  | Power limit           | Overclock settings                                  |
 | ----------- | ------------ | ------------- | --------------------- | --------------------------------------------------- |
 | 3080Ti      | 35.7 MH/s    | 29.6 MH/s     | PL 82% (287W)         | mem +1000 (linux +2000), core 0                     |
