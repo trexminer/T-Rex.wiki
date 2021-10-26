@@ -1,6 +1,3 @@
-# T-Rex FAQ
-
-
 ## How do I start mining?
 Before you can mine, you need a crypto wallet. [MetaMask](https://metamask.io/) is an easy to setup/use wallet that works in your browser and on your phone.
 
