@@ -37,7 +37,6 @@
 * [Why are some of my config.json settings not working?](#why-are-some-of-my-configjson-settings-not-working)  
 * [Why does --autoupdate not work?](#why-does---autoupdate-not-work)  
 * [How do I pause a rig/miner?](#how-do-i-pause-a-rigminer)  
-* [Other options:](#other-options)  
 * [I'm getting a "code -6"](#im-getting-a-code--6)  
 * [How do I set extra parameters in HiveOS?](#how-do-i-set-extra-parameters-in-hiveos)  
 * [I'm getting a "No connection" error, but my network connection is fine](#im-getting-a-no-connection-error-but-my-network-connection-is-fine)  
