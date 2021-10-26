@@ -21,7 +21,7 @@
 * [How do I verify miner authenticity?](#how-do-i-verify-miner-authenticity)  
 * [What does the red (!) mean?](#what-does-the-red--mean)  
 * [High CPU usage](#high-cpu-usage)  
-* [Why can't I save settings in the web gui?](#why-cant-i-save-settings-in-the-web-gui)  
+* [Why can't I save settings in the WebUI?](#why-cant-i-save-settings-in-the-webui)  
 * [What are the red numbers behind the "R:"?](#what-are-the-red-numbers-behind-the-r)  
 * [How do I create an API Key?](#how-do-i-create-an-api-key)  
 * [How do I use an API Key once I've created it?](#how-do-i-use-an-api-key-once-ive-created-it)  
@@ -208,7 +208,7 @@ If you experience high CPU usage by T-Rex miner process on Windows and your NVID
   
 To disable it, go to Start -> Settings -> Display -> Graphics settings, and turn it off.
 
-## Why can't I save settings in the web gui?
+## Why can't I save settings in the WebUI?
 You probably don't have a config file in the T-Rex directory, or you forgot to launch T-Rex with the -c (--config) option.
 
 Copy-paste or rename the ```config_example``` sample file to something like ```config.json``` and add ```--config config.json``` to your batch file.
