@@ -325,6 +325,12 @@ Available combinations along with memory requirements:
 See https://github.com/trexminer/T-Rex/wiki/LHR on how to set it up.
 WebUI is not updated yet to reflect second algo stats in dual mode, but will be in future.
 
+## Why does my GPU keep tripping LHR and LHR tune value keeps going down?
+If you struggle to find overclock settings that don't trigger LHR and LHR tune value keeps going down - this is especially
+relevant to dual mining mode - try reducing locked core clock (`--lock-cclock`) until it doesn't happen anymore. Pick
+a safe LHR tune value (`--lhr-tune 20` for dual mining mode, `--lhr-tune 60` for ETH, `--lhr-tune 80` for ERGO), and lower
+`--lock-cclock` until LHR no longer engages. Then try higher LHR tune values.
+
 ## Why are some of my config.json settings not working?
 If you specify any commands in your batch file aside from `--config conf.json` you will not be able to change those you do specify beyond that.
        
