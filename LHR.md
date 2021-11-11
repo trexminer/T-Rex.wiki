@@ -104,3 +104,6 @@ hashrate as opposed to 1 minute average (which is the default).
 * Don't change your overclock settings too much while the miner is running, particularly be careful with the changes
 that may result in a rapid hashrate drop, like reducing memory overclock or decreasing power limit significantly
 (all during mining) - this can trick the miner into thinking the LHR has kicked in.
+
+* If you struggle to find overclock settings that don't trigger LHR and LHR tune value keeps going down, try reducing
+locked core clock (`--lock-cclock`) until it doesn't happen anymore.
