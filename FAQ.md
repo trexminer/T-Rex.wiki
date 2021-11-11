@@ -34,6 +34,7 @@
 * [What is LHR?](#what-is-lhr)  
 * [What cards are LHR?](#what-cards-are-lhr)  
 * [What is LHR unlock dual mining mode?](#what-is-lhr-unlock-dual-mining-mode)  
+* [Why does my GPU keep hitting LHR locks?](#why-does-my-gpu-keep-hitting-lhr-locks)  
 * [Why are some of my config.json settings not working?](#why-are-some-of-my-configjson-settings-not-working)  
 * [Why does --autoupdate not work?](#why-does---autoupdate-not-work)  
 * [How do I pause a rig/miner?](#how-do-i-pause-a-rigminer)  
