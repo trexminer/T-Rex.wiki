@@ -22,6 +22,10 @@ script:
 `--api-key <generated_key>`
 4. Start the miner. Now when you try to access WebUI, it will prompt you to enter the password that you used in step 2.
 
+Steps 2 and 3 can be combined into one if you use T-Rex with a config file: run
+`t-rex --api-generate-key <your_password> -c <your_config_file>` and the generated key will be inserted into your
+config file automatically.
+
 **Note:** there is no way to recover your password from the API key, so if you forget it, regenerate the key using a
 new password.
 
@@ -35,5 +39,7 @@ after clicking "SAVE SETTINGS" button. "RESTART MINER" button is the top of the 
 
 # Customisation
 
-If you prefer the look of our old WebUI, download [webui.zip](https://github.com/trexminer/T-Rex/releases/download/0.23.1/webui.zip), put it next to T-Rex executable, and restart the miner. It will automatically start using the old monitoring page.
-Alternatively, you can develop your own UI - use the old UI archive as a template. All HTML, JS, and CSS files must be in a ZIP archive called `webui.zip` for the miner to pick it up.
+If you prefer the look of our old WebUI, download [webui.zip](https://github.com/trexminer/T-Rex/releases/download/0.23.1/webui.zip),
+put it next to T-Rex executable, and restart the miner. It will automatically start using the old monitoring page.
+Alternatively, you can develop your own UI - use the old UI archive as a template. All HTML, JS, and CSS files must
+be in a ZIP archive called `webui.zip` for the miner to pick it up.
