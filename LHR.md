@@ -39,7 +39,7 @@ mode is not for you as the miner will be constantly hitting LHR locks.
 | 3070Ti      | 23.1 MH/s    | 123.9 MH/s    | ~170W (locked clock)  | --lock-cclock 1540, mem +1300 (linux +2600), core 0 |
 | 3060        | 12.5 MH/s    | 74.5 MH/s     | ~90W  (locked clock)  | --lock-cclock 1250, mem +1300 (linux +2600), core 0 |
 
-### ETH+RVN
+### ETH+RVN, ETH+FIRO
 
 Requires 10GB+ VRAM.  
 | GPU         | ETH hashrate | RVN hashrate  | Power limit           | Overclock settings                                  |
@@ -61,17 +61,17 @@ This section will be updated as more people provide their feedback on what setti
 ## Option 2: "standard" LHR unlock
 
 ### ETH
-T-Rex has partial LHR unlock functionality for 30xx GPUs mining `ethash` (~70% of full hashrate).  
+T-Rex has partial LHR unlock functionality for 30xx GPUs mining `ethash` (~74% of full hashrate).  
 
 * LHR mode is enabled by default for LHR cards, however, if you want to override LHR card auto-detection, you can do
 so by specifying `--lhr-tune` parameter which takes values from -1 to 100:  
-`-1` - auto-mode (LHR tune is set to 71 (or 68 in low power mode) for LHR cards and 0 for non-LHR)  
+`-1` - auto-mode (LHR tune is set to 74 (or 68 in low power mode) for LHR cards and 0 for non-LHR)  
 ` 0` - disabled (use for non-LHR cards)  
 `68` - recommended starting value for most LHR cards in low power mode (see `--lhr-low-power`)  
-`71` - recommended starting value for most LHR cards  
-It can also be set for each GPU separately, e.g. `--lhr-tune 0,0,71.5,0` - this will tell the miner that the third GPU
-is LHR and that it needs to start with the tuning value of `71.5`, while the rest of the cards are non-LHR.  
-HiveOS equivalent would be `"lhr-tune": "0,0,71.5,0"`
+`74` - recommended starting value for most LHR cards  
+It can also be set for each GPU separately, e.g. `--lhr-tune 0,0,74.5,0` - this will tell the miner that the third GPU
+is LHR and that it needs to start with the tuning value of `74.5`, while the rest of the cards are non-LHR.  
+HiveOS equivalent would be `"lhr-tune": "0,0,74.5,0"`
 
 ### ERGO
 ERGO mining, as opposed to ETH, isn't targeted by LHR so its effect is not as pronounced.  
