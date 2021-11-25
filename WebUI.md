@@ -15,7 +15,8 @@ Steps to set up WebUI password:
 1. Open command prompt and navigate to the directory where the miner executable is.
 2. Run `t-rex --api-generate-key <your_password>`.  
 The password must be 8-64 characters long, without spaces, and must
-contain at least one digit, lowercase, and uppercase letters.
+contain at least one digit, lowercase, and uppercase letters.  
+(Windows) If a new command prompt opens and quickly closes, go to step 1 and run the command prompt under Administrator.
 3. The output from step 2 is your API key, and it needs to be added as an extra T-Rex parameter in your `*.bat`/`*.sh`
 script:  
 `--api-key <generated_key>`
