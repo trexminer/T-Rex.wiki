@@ -389,6 +389,9 @@ This usually happens when Windows Firewall blocks network connections initiated 
 10. Click "OK"
 11. Reboot
 
+Another possible reason, if you're based in mainland China, is DNS tampering. To circumvent that, run
+the miner with `--no-sni --dns-https-server 1.1.1.1` parameters.
+
 ## Why does `--autoupdate` not work?
 It only works for T-Rex 0.23.0+. There was a breaking change in 0.23.0 so auto updates was disabled for any version older than that.
        
