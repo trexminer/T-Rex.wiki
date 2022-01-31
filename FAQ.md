@@ -233,7 +233,7 @@ Note: On Linux Nvidia only exposes the core temps via the Nvidia driver. There i
 ## Why can't I see memory temperatures in T-Rex?
 You can only see things that the card exposes to the Nvidia driver, which is the fault of Nvidia, not T-Rex.
 
-T-Rex simply uses the native NVAPI functions.
+T-Rex simply uses the native NVAPI functions - these are only available on Windows.
 
 ## How do I create an API Key?
 `--api-generate-key` does not automatically append/edit the JSON at the current moment, in the meanwhile we have to do it manually.
