@@ -1,4 +1,5 @@
 * [API](https://github.com/trexminer/T-Rex/wiki/API)
 * [FAQ](https://github.com/trexminer/T-Rex/wiki/FAQ)
 * [LHR](https://github.com/trexminer/T-Rex/wiki/LHR)
+* [Dual mining](https://github.com/trexminer/T-Rex/wiki/Dual-mining)
 * [WebUI](https://github.com/trexminer/T-Rex/wiki/WebUI)
