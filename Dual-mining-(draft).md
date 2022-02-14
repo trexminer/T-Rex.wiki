@@ -29,7 +29,7 @@ dual mine. See the options below:
 * `a2` - the GPU will be mining just the secondary algorithm (the one you set in `--dual-algo`)  
 * `a12` - the GPU will be mining both algorithms at the same time (dual mining)  
 
-`<tuning coefficient>` is optional and can be one of the following:  
+`<tuning coefficient>` is optional, only applicable to non-LHR cards, and can be one of the following:  
 * `rXX` - "dual ratio" coefficient set to `XX`.  
 The following equation illustrates what "dual ratio" is:  
 `<secondary algorithm hashrate> * <dual ratio> = <primary algorithm hashrate>`  
