@@ -73,3 +73,4 @@ GPU#6: non-LHR, mines ETH+ALPH with dual ratio that maximises profitability base
 * Due to its nature dual mining is very power hungry, so if you want to maximise your secondary algo hashrate try
 raising the power limit. An even better way would be to leave the power limit at max and lock the core clock instead,
 for the GPUs that support it.
+* Do not forget to restart the miner after changing overclock settings
