@@ -32,7 +32,7 @@ dual mine. See the options below:
 `<tuning coefficient>` is optional, only applicable to non-LHR cards, and can be one of the following:  
 * `rXX` - "dual ratio" coefficient set to `XX`.  
 The following equation illustrates what "dual ratio" is:  
-`<secondary algorithm hashrate> * <dual ratio> = <primary algorithm hashrate>`  
+`<dual ratio> = <secondary algorithm hashrate> / <primary algorithm hashrate>`  
 This coefficient is printed out in the console shortly after the mining starts.
 * `hXX` - primary algo hashrate percentage `XX`%.  
 
