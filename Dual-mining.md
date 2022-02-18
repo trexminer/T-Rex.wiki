@@ -29,16 +29,17 @@ dual mine. See the options below:
 * `a2` - the GPU will be mining just the secondary algorithm (the one you set in `--dual-algo`)  
 * `a12` - the GPU will be mining both algorithms at the same time (dual mining)  
 
-`<tuning coefficient>` is optional, only applicable to non-LHR cards, and can be one of the following:  
+`<tuning coefficient>` is optional, and can be one of the following:  
 * `rXX` - "dual ratio" coefficient set to `XX`.  
 The following equation illustrates what "dual ratio" is:  
-`<dual ratio> = <secondary algorithm hashrate> / <primary algorithm hashrate>`  
+`<dual ratio> = <secondary algorithm hashrate> / <primary algorithm hashrate>`
+(the formula becomes a little more complicated for LHR cards, but that's the gist of it).  
 This coefficient is printed out in the console shortly after the mining starts.
-* `hXX` - primary algo hashrate percentage `XX`%.  
+* `hXX` - primary algo hashrate percentage `XX`% (only applicable to non-LHR cards).  
 
 Default value for `--dual-algo-mode` is `a12`, meaning all GPUs will be mining in dual mode with default settings - 
 non-LHR will try to maintain 98% of the primary algorithm maximum hashrate, and LHR ones will be dual mining at
-LHR 68 unless LHR tune values are explicitly set.
+LHR 74 unless unless LHR tune values are explicitly set to a different value.
 
 
 > `--profit-per-mh <profit_algo1>:<profit_algo2>`
@@ -54,14 +55,14 @@ Your LHR cards will be dual mining according to the specified LHR tune values.
 Consider the following set of parameters, assuming they are part of a ETH+ALPH config:  
 ```
 --dual-algo-mode a2,a1,a12,a12:r15,a1,a12:h95,a12
---lhr-tune 0,74,68,0,0,0,0
+--lhr-tune 0,74,73,0,0,0,0
 --profit-per-mh 0.0516:0.0012
 ```
 This config translates into the following:
 
 GPU#0: non-LHR, mines ALPH  
 GPU#1: LHR, mines ETH with LHR 74  
-GPU#2: LHR, mines ETH+ALPH with LHR 68  
+GPU#2: LHR, mines ETH+ALPH with LHR 73  
 GPU#3: non-LHR, mines ETH+ALPH with dual ratio 15  
 GPU#4: non-LHR, mines ETH  
 GPU#5: non-LHR, mines ETH+ALPH with ETH hashrate being approximately 95% of its max value in single mode  
@@ -73,4 +74,4 @@ GPU#6: non-LHR, mines ETH+ALPH with dual ratio that maximises profitability base
 * Due to its nature dual mining is very power hungry, so if you want to maximise your secondary algo hashrate try
 raising the power limit. An even better way would be to leave the power limit at max and lock the core clock instead,
 for the GPUs that support it.
-* Do not forget to restart the miner after changing overclock settings
+* Do not forget to restart the miner after changing overclock settings.
