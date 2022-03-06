@@ -39,7 +39,7 @@ This coefficient is printed out in the console shortly after the mining starts.
 
 Default value for `--dual-algo-mode` is `a12`, meaning all GPUs will be mining in dual mode with default settings - 
 non-LHR will try to maintain 98% of the primary algorithm maximum hashrate, and LHR ones will be dual mining at
-LHR 74 unless unless LHR tune values are explicitly set to a different value.
+LHR 74 unless LHR tune values are explicitly set to a different value.
 
 
 > `--profit-per-mh <profit_algo1>:<profit_algo2>`
