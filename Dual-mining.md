@@ -29,13 +29,18 @@ dual mine. See the options below:
 * `a2` - the GPU will be mining just the secondary algorithm (the one you set in `--dual-algo`)  
 * `a12` - the GPU will be mining both algorithms at the same time (dual mining)  
 
-`<tuning coefficient>` is optional, and can be one of the following:  
-* `rXX` - "dual ratio" coefficient set to `XX`.  
-The following equation illustrates what "dual ratio" is:  
-`<dual ratio> = <secondary algorithm hashrate> / <primary algorithm hashrate>`
-(the formula becomes a little more complicated for LHR cards, but that's the gist of it).  
-This coefficient is printed out in the console shortly after the mining starts.
-* `hXX` - primary algo hashrate percentage `XX`% (only applicable to non-LHR cards).  
+`<tuning coefficient>` is optional, and can be one of the following:
+
+| Tuning coefficient | GPU type | Description                                  | Formula                                                     |
+|--------------------|----------|----------------------------------------------|-------------------------------------------------------------|
+| `rXX`              | non-LHR  | "dual ratio" `XX`                            | `H2 = H1 * <dual ratio>`                                    |
+| `hXX`              | non-LHR  | primary algo hashrate percentage `XX`%       | `H1 = H1_max * <hashrate percentage> / 100.0`               |
+| `rXX:lrYY`         | LHR      | "dual ratio" `XX` <br> "LHR dual ratio" `YY` | `H2 = H1 * <dual ratio> + (H1_max - H1) * <LHR dual ratio>` |
+
+where  
+`H1` - primary algorithm hashrate  
+`H2` - secondary algorithm hashrate  
+`H1_max` - maximum theoretical primary algorithm hashrate  
 
 Default value for `--dual-algo-mode` is `a12`, meaning all GPUs will be mining in dual mode with default settings - 
 non-LHR will try to maintain 98% of the primary algorithm maximum hashrate, and LHR ones will be dual mining at
@@ -54,8 +59,8 @@ Your LHR cards will be dual mining according to the specified LHR tune values.
 #### Example
 Consider the following set of parameters, assuming they are part of a ETH+ALPH config:  
 ```
---dual-algo-mode a2,a1,a12,a12:r15,a1,a12:h95,a12
---lhr-tune 0,74,73,0,0,0,0
+--dual-algo-mode a2,a1,a12,a12:r15:lr19,a12:r15,a1,a12:h95,a12
+--lhr-tune 0,74,73,72,0,0,0,0
 --profit-per-mh 0.0516:0.0012
 ```
 This config translates into the following:
@@ -63,10 +68,11 @@ This config translates into the following:
 GPU#0: non-LHR, mines ALPH  
 GPU#1: LHR, mines ETH with LHR 74  
 GPU#2: LHR, mines ETH+ALPH with LHR 73  
-GPU#3: non-LHR, mines ETH+ALPH with dual ratio 15  
-GPU#4: non-LHR, mines ETH  
-GPU#5: non-LHR, mines ETH+ALPH with ETH hashrate being approximately 95% of its max value in single mode  
-GPU#6: non-LHR, mines ETH+ALPH with dual ratio that maximises profitability based on the data set in `--profit-per-mh`
+GPU#3: LHR, mines ETH+ALPH with LHR 72, dual ratio 15, LHR dual ratio 19  
+GPU#4: non-LHR, mines ETH+ALPH with dual ratio 15  
+GPU#5: non-LHR, mines ETH  
+GPU#6: non-LHR, mines ETH+ALPH with ETH hashrate being approximately 95% of its max value in single mode  
+GPU#7: non-LHR, mines ETH+ALPH with dual ratio that maximises profitability based on the data set in `--profit-per-mh`
 (ETH expected profit is $0.0516/MH, ALPH - $0.0012/MH)
 
 ## Tips
